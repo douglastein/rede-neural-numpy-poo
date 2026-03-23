@@ -1,0 +1,59 @@
+# Neural Network from Scratch com NumPy
+
+Este projeto demonstra, de forma prática e didática, como construir um algoritmo de Machine Learning do zero utilizando apenas **NumPy** e **Programação Orientada a Objetos (POO)**.
+
+A proposta é ir além do uso de bibliotecas prontas e explorar os fundamentos matemáticos por trás de uma rede neural simples.
+
+---
+
+## Objetivo
+
+Implementar uma rede neural básica para classificação binária, evidenciando na prática conceitos como:
+
+- Operações com matrizes  
+- Forward Pass  
+- Função de ativação Sigmoide  
+- Cálculo de erro  
+- Backpropagation (gradientes)  
+- Atualização de pesos e bias  
+
+---
+
+## Estrutura do Projeto
+
+O projeto foi desenvolvido em formato de notebook:
+- Rede_Neural.ipynb
+
+
+---
+
+## Dataset
+
+Foi utilizado um pequeno dataset fictício (n = 10) com o seguinte contexto:
+
+- **X1:** Percentual de uso do limite do cartão de crédito  
+- **X2:** Número de atrasos no pagamento  
+- **y:**  
+  - 0 → Baixo risco de inadimplência  
+  - 1 → Alto risco de inadimplência  
+
+O objetivo do modelo é prever o risco de inadimplência com base nessas variáveis.
+
+---
+
+## Como Executar
+
+1. Clone o repositório:
+
+git clone https://github.com/douglastein/rede-neural-numpy-poo
+cd rede-neural-numpy-poo
+
+
+2. Instale as dependências:
+
+pip install -r requirements.txt
+
+
+3. Abra o notebook:
+
+jupyter notebook
