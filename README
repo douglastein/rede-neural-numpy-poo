@@ -1,8 +1,8 @@
 # Neural Network from Scratch com NumPy
 
-Este projeto demonstra, de forma prática e didática, como construir um algoritmo de Machine Learning do zero utilizando apenas **NumPy** e **Programação Orientada a Objetos (POO)**.
+Este projeto demonstra, de forma prática e didática, como construir um algoritmo de Machine Learning do zero utilizando NumPy e Programação Orientada a Objetos (POO).
 
-A proposta é ir além do uso de bibliotecas prontas e explorar os fundamentos matemáticos por trás de uma rede neural simples.
+A proposta é ir além do uso de bibliotecas prontas e explorar os fundamentos matemáticos por trás de uma rede neural.
 
 ---
 
@@ -21,7 +21,7 @@ Implementar uma rede neural básica para classificação binária, evidenciando 
 
 ## Estrutura do Projeto
 
-O projeto foi desenvolvido em formato de notebook:
+Por ser um projeto com visão educacional, ele foi desenvolvido em formato de notebook:
 - Rede_Neural.ipynb
 
 
